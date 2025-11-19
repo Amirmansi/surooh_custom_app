@@ -29,9 +29,9 @@ app_license = "ehusb ltd"
 # page_js = {"page" : "public/js/file.js"}
 
 # include js in doctype views
-# doctype_js = {"doctype" : "public/js/doctype.js"}
+doctype_js = {"Account" : "surooh_app/doctype/account/account.js"}
 # doctype_list_js = {"doctype" : "public/js/doctype_list.js"}
-# doctype_tree_js = {"doctype" : "public/js/doctype_tree.js"}
+#doctype_tree_js = {"Account" : "surooh_app/doctype/account/account_tree.js"}
 # doctype_calendar_js = {"doctype" : "public/js/doctype_calendar.js"}
 
 # Home Pages
@@ -102,13 +102,15 @@ app_license = "ehusb ltd"
 # ---------------
 # Hook on document methods and events
 
-# doc_events = {
-#	"*": {
-#		"on_update": "method",
-#		"on_cancel": "method",
-#		"on_trash": "method"
-#	}
-# }
+doc_events = {
+	"Budget Details": {
+		"on_cancel": "surooh_custom_app.surooh_app.doctype.budget_details.budget_details.on_cancel",
+		"on_trash": "surooh_custom_app.surooh_app.doctype.budget_details.budget_details.on_trash"
+	}
+	#"Account":{
+	#	"before_save ":"surooh_custom_app.surooh_app.doctype.account.account.before_save "
+	#}
+}
 
 # Scheduled Tasks
 # ---------------
